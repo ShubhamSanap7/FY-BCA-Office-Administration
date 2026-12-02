@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BCA FY Office Administration — Interactive Syllabus & Exam Prep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">W</div>
+        <div>
+          <span class="brand-title">BCA FY Office Admin</span>
+          <span class="brand-sub">MS Word Interactive Syllabus (CIA &amp; ESE)</span>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#overview">Overview</a>
+        <a href="#ribbon-lab">Ribbon Explorer</a>
+        <a href="#exercises">Exercises (1–11)</a>
+        <a href="#sandboxes">Interactive Labs</a>
+        <a href="#videos">Videos (1–20)</a>
+        <a href="#revision">Revision &amp; Shortcuts</a>
+        <a href="#quiz" class="nav-cta">Practice Tests</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="progress-pill" title="Overall Syllabus Mastery">
+          <span class="progress-dot"></span>
+          <span id="global-progress-text">0% Mastered</span>
+        </div>
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode" title="Toggle Dark/Light Theme">
+          <span id="theme-icon">🌙</span>
+        </button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-nav" class="mobile-nav hidden">
+      <a href="#overview">Overview</a>
+      <a href="#ribbon-lab">Ribbon Explorer</a>
+      <a href="#exercises">Exercises (1–11)</a>
+      <a href="#sandboxes">Interactive Labs</a>
+      <a href="#videos">Videos (1–20)</a>
+      <a href="#revision">Revision &amp; Shortcuts</a>
+      <a href="#quiz">Practice Tests</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Overview Section -->
+    <section id="overview" class="hero">
+      <div class="hero-content">
+        <div class="badge-row">
+          <span class="badge badge-cia">CIA Internal: Ex 1–6 (Videos 1–10)</span>
+          <span class="badge badge-ese">ESE External: Ex 7–11 (Videos 11–20)</span>
+        </div>
+        <h1>Master BCA FY Office Administration in One Interactive Page</h1>
+        <p class="hero-desc">
+          Learn every MS Word Ribbon path, keyboard shortcut, formatting tool, table style, and Mail Merge workflow through interactive simulators, visual walkthroughs, exam checklists, and instant-feedback practice tests.
+        </p>
+        <div class="hero-actions">
+          <a href="#exercises" class="btn btn-primary">Start Learning (Ex 1–11)</a>
+          <a href="#quiz" class="btn btn-secondary">Take Exam Mock Test</a>
+          <button id="reset-progress-btn" class="btn btn-ghost" title="Reset saved progress">Reset Progress</button>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-value" id="stat-exercises">0 / 11</span>
+          <span class="stat-label">Exercises Learned</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="stat-checklist">0 / 12</span>
+          <span class="stat-label">Checklist Items</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="stat-quiz-best">—</span>
+          <span class="stat-label">Best Quiz Score</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">20</span>
+          <span class="stat-label">Video Guide Mapped</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive MS Word Ribbon Explorer -->
+    <section id="ribbon-lab" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Exercise 1 Foundation</span>
+          <h2>Interactive MS Word Ribbon Explorer</h2>
+          <p>Click any tab to inspect its groups, exam-critical tools, and whether it's on-syllabus or off-syllabus.</p>
+        </div>
+      </div>
+
+      <div class="ribbon-simulator card">
+        <div class="word-titlebar">
+          <div class="qat">
+            <span title="Quick Access Toolbar: Save">💾</span>
+            <span title="Undo (Ctrl+Z)">↩️</span>
+            <span title="Redo (Ctrl+Y)">↪️</span>
+            <span class="qat-label">Quick Access Toolbar</span>
+          </div>
+          <div class="doc-title">Document1 - Microsoft Word (Syllabus Explorer)</div>
+          <div class="ribbon-fact">Ribbon introduced in Word 2007</div>
+        </div>
+
+        <div class="ribbon-tabs" role="tablist" aria-label="Word Ribbon Tabs">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="ribbon-body" id="ribbon-groups-container">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="ribbon-inspector" id="ribbon-inspector">
+          <div class="inspector-placeholder">
+            👆 Click any Ribbon tab or tool above to see its exact <strong>Tab → Group → Feature</strong> path, shortcut, and exam tips.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete Exercises 1-11 -->
+    <section id="exercises" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Core Curriculum</span>
+          <h2>All 11 Syllabus Exercises</h2>
+          <p>Detailed explanations, exact menu paths, shortcuts, and likely exam questions for both CIA and ESE.</p>
+        </div>
+        <div class="filter-pills" role="group" aria-label="Filter Exercises">
+          <button class="pill active" data-ex-filter="all">All (1–11)</button>
+          <button class="pill" data-ex-filter="CIA">CIA (1–6)</button>
+          <button class="pill" data-ex-filter="ESE">ESE (7–11)</button>
+        </div>
+      </div>
+
+      <div class="search-bar-wrap">
+        <input type="search" id="exercise-search" class="search-input" placeholder="Search topics, shortcuts, or tools (e.g., Ctrl+D, Watermark, Mail Merge, Banded Rows)..." />
+      </div>
+
+      <div id="exercises-grid" class="exercises-list">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Interactive Hands-On Labs / Simulators -->
+    <section id="sandboxes" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Learn by Doing</span>
+          <h2>Interactive MS Word Labs</h2>
+          <p>Practice key exam concepts live without opening Word.</p>
+        </div>
+      </div>
+
+      <div class="lab-tabs">
+        <button class="lab-tab active" data-lab="lab-font">Ex 2, 3 &amp; 8: Font, Paragraph &amp; Lists</button>
+        <button class="lab-tab" data-lab="lab-page">Ex 4: Watermark, Border &amp; Header</button>
+        <button class="lab-tab" data-lab="lab-table">Ex 6 &amp; 7: Table Styles &amp; Options</button>
+        <button class="lab-tab" data-lab="lab-mailmerge">Ex 11: Mail Merge Simulator</button>
+      </div>
+
+      <!-- Lab 1: Font, Paragraph & Lists -->
+      <div id="lab-font" class="lab-panel card active">
+        <div class="lab-controls">
+          <div class="control-group">
+            <label>Home → Font</label>
+            <div class="btn-row">
+              <select id="sim-font-family" class="mini-select" aria-label="Font Family">
+                <option value="Calibri, sans-serif" selected>Calibri (Default)</option>
+                <option value="'Times New Roman', serif">Times New Roman</option>
+                <option value="Arial, sans-serif">Arial</option>
+                <option value="'Georgia', serif">Georgia</option>
+              </select>
+              <select id="sim-font-size" class="mini-select" aria-label="Font Size">
+                <option value="11pt" selected>11 pt (Default)</option>
+                <option value="14pt">14 pt</option>
+                <option value="18pt">18 pt</option>
+                <option value="24pt">24 pt</option>
+              </select>
+              <button class="tool-btn" id="sim-bold" title="Ctrl+B"><strong>B</strong></button>
+              <button class="tool-btn" id="sim-italic" title="Ctrl+I"><em>I</em></button>
+              <button class="tool-btn" id="sim-underline" title="Ctrl+U"><u>U</u></button>
+              <button class="tool-btn" id="sim-strike" title="Strikethrough"><s>ab</s></button>
+              <button class="tool-btn" id="sim-highlight" title="Text Highlight">🖍️</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label>Home → Paragraph (Alignment &amp; Spacing)</label>
+            <div class="btn-row">
+              <button class="tool-btn active" data-align="left" title="Align Left (Ctrl+L)">⬅️ Left</button>
+              <button class="tool-btn" data-align="center" title="Center (Ctrl+E)">↔️ Center</button>
+              <button class="tool-btn" data-align="right" title="Align Right (Ctrl+R)">➡️ Right</button>
+              <button class="tool-btn" data-align="justify" title="Justify (Ctrl+J)">☰ Justify</button>
+              <select id="sim-line-height" class="mini-select" title="Line Spacing">
+                <option value="1.15" selected>Line Spacing: 1.15</option>
+                <option value="1.5">Line Spacing: 1.5</option>
+                <option value="2.0">Line Spacing: 2.0</option>
+              </select>
+              <button class="tool-btn" id="sim-indent-inc" title="Increase Indent">⇥ Indent +</button>
+              <button class="tool-btn" id="sim-indent-dec" title="Decrease Indent">⇤ Indent -</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label>Ex 8: Bullets &amp; Numbering</label>
+            <div class="btn-row">
+              <button class="tool-btn active" data-list="none">Normal Text</button>
+              <button class="tool-btn" data-list="bullets" title="Ctrl+Shift+L">• Bullets</button>
+              <button class="tool-btn" data-list="numbers">1. Numbering</button>
+              <button class="tool-btn" data-list="roman">I. Roman</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lab-preview-area">
+          <div class="path-readout" id="font-lab-path">Active Path: Home → Font / Paragraph (Default: Calibri 11 pt)</div>
+          <div id="sim-doc-page" class="word-page">
+            <div id="sim-doc-content" contenteditable="true" spellcheck="false">
+              BCA First Year — Office Administration.<br />
+              Practice formatting this text using the Ribbon controls above! Notice how Calibri 11 pt is the default font in modern Word (max font size is 1638 pt, Font dialog opens with Ctrl+D).
+            </div>
+            <ul id="sim-list-preview" class="hidden">
+              <li>Home Tab: Font &amp; Paragraph formatting</li>
+              <li>Insert Tab: Tables, Equations (Alt+=), Illustrations</li>
+              <li>Design Tab: Watermark &amp; Page Borders</li>
+              <li>Mailings Tab: Start Mail Merge &amp; Insert Merge Field</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lab 2: Page Border, Watermark & Header/Footer -->
+      <div id="lab-page" class="lab-panel card">
+        <div class="lab-controls">
+          <div class="control-group">
+            <label>Design → Watermark</label>
+            <div class="btn-row">
+              <button class="tool-btn active" data-wm="NONE">None</button>
+              <button class="tool-btn" data-wm="DRAFT">DRAFT</button>
+              <button class="tool-btn" data-wm="CONFIDENTIAL">CONFIDENTIAL</button>
+              <button class="tool-btn" data-wm="BCA EXAM">Custom: BCA EXAM</button>
+            </div>
+          </div>
+          <div class="control-group">
+            <label>Design → Page Borders</label>
+            <div class="btn-row">
+              <button class="tool-btn" data-border="none">No Border</button>
+              <button class="tool-btn active" data-border="solid">Box (Solid)</button>
+              <button class="tool-btn" data-border="double">Double Line</button>
+              <button class="tool-btn" data-border="dashed">Dashed</button>
+            </div>
+          </div>
+          <div class="control-group">
+            <label>Insert → Header &amp; Footer</label>
+            <div class="btn-row">
+              <label class="toggle-chip"><input type="checkbox" id="sim-header-toggle" checked /> Show Header</label>
+              <label class="toggle-chip"><input type="checkbox" id="sim-footer-toggle" checked /> Show Footer (Page #)</label>
+              <label class="toggle-chip"><input type="checkbox" id="sim-firstpage-toggle" /> Different First Page</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="lab-preview-area">
+          <div class="path-readout" id="page-lab-path">Design → Watermark / Page Borders | Insert → Header &amp; Footer</div>
+          <div id="sim-page-canvas" class="word-page page-design-canvas border-solid">
+            <div id="sim-wm-layer" class="watermark-layer"></div>
+            <div id="sim-header-bar" class="hf-bar header-bar">Header: BCA FY Office Administration — CIA Notes</div>
+            <div class="page-body-dummy">
+              <h4>Sample Document Page</h4>
+              <p><strong>Watermark</strong> is located on <code>Design → Watermark</code>.</p>
+              <p><strong>Page Borders</strong> is located on <code>Design → Page Borders</code>.</p>
+              <p><strong>Header / Footer / Page Number</strong> are on <code>Insert → Header &amp; Footer</code>. Selecting "Different First Page" hides/changes the header &amp; footer on Page 1.</p>
+            </div>
+            <div id="sim-footer-bar" class="hf-bar footer-bar">Footer: Page 1 of 1</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lab 3: Table Styles & Options -->
+      <div id="lab-table" class="lab-panel card">
+        <div class="lab-controls">
+          <div class="control-group">
+            <label>Table Tools → Table Design → Table Style Options</label>
+            <div class="btn-row">
+              <label class="toggle-chip"><input type="checkbox" id="tbl-header-row" checked /> Header Row</label>
+              <label class="toggle-chip"><input type="checkbox" id="tbl-banded-rows" checked /> Banded Rows</label>
+              <label class="toggle-chip"><input type="checkbox" id="tbl-total-row" /> Total Row</label>
+              <label class="toggle-chip"><input type="checkbox" id="tbl-first-col" /> First Column</label>
+            </div>
+          </div>
+          <div class="control-group">
+            <label>Table Style Theme</label>
+            <div class="btn-row">
+              <button class="tool-btn active" data-tbl-theme="blue">Blue Accent</button>
+              <button class="tool-btn" data-tbl-theme="green">Green Accent</button>
+              <button class="tool-btn" data-tbl-theme="grid">Plain Table Grid (Default)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lab-preview-area">
+          <div class="path-readout">Table Tools → Design → Table Styles | Tip: Press <kbd>Tab</kbd> in the last cell to add a new row!</div>
+          <div class="word-page">
+            <h4 style="margin-top:0;">Exercise 6 &amp; 7: Student Mark Sheet Table</h4>
+            <table id="sim-table-el" class="sim-table theme-blue has-header has-banded">
+              <thead>
+                <tr>
+                  <th>Subject</th>
+                  <th>CIA (30)</th>
+                  <th>ESE (70)</th>
+                  <th>Total (100)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Office Admin</td>
+                  <td>27</td>
+                  <td>62</td>
+                  <td>89</td>
+                </tr>
+                <tr>
+                  <td>C Programming</td>
+                  <td>25</td>
+                  <td>58</td>
+                  <td>83</td>
+                </tr>
+                <tr>
+                  <td>Web Tech</td>
+                  <td>28</td>
+                  <td>64</td>
+                  <td>92</td>
+                </tr>
+                <tr class="total-row-tr">
+                  <td>Grand Total</td>
+                  <td>80</td>
+                  <td>184</td>
+                  <td>264</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lab 4: Mail Merge Simulator -->
+      <div id="lab-mailmerge" class="lab-panel card">
+        <div class="lab-controls">
+          <div class="control-group">
+            <label>Mailings → Preview Results &amp; Data Source (Excel/CSV)</label>
+            <div class="btn-row">
+              <button class="tool-btn active" id="mm-toggle-preview">👁️ Preview Results: ON</button>
+              <button class="tool-btn" id="mm-prev-rec">◀ Prev Recipient</button>
+              <span id="mm-rec-indicator" class="rec-badge">Record 1 of 3</span>
+              <button class="tool-btn" id="mm-next-rec">Next Recipient ▶</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lab-preview-area">
+          <div class="path-readout">Mailings → Start Mail Merge → Letters → Select Recipients → Insert Merge Field → Preview Results → Finish &amp; Merge</div>
+          <div class="mm-split">
+            <div class="word-page mm-doc">
+              <div class="mm-tag">Main Document (Template Letter)</div>
+              <p>Date: <span class="mm-field" data-field="Date">15 Dec 2026</span></p>
+              <p>Dear <span class="mm-field" data-field="FirstName">Aarav</span> <span class="mm-field" data-field="LastName">Patel</span>,</p>
+              <p>
+                You are cordially invited to the <strong><span class="mm-field" data-field="Event">BCA Annual Tech Fest</span></strong>
+                at <strong><span class="mm-field" data-field="Venue">Main Auditorium</span></strong>.
+              </p>
+              <p>Sincerely,<br />Department of Computer Applications</p>
+            </div>
+            <div class="mm-datasource">
+              <div class="mm-tag">Data Source (Recipients Table)</div>
+              <table class="mini-data-table" id="mm-data-table">
+                <thead>
+                  <tr><th>#</th><th>FirstName</th><th>LastName</th><th>Event</th></tr>
+                </thead>
+                <tbody>
+                  <!-- Populated by JS -->
+                </tbody>
+              </table>
+              <p class="mm-note">
+                <strong>Exam True/False Tip:</strong> Mail Merge generates <em>one</em> merged document containing multiple letters (not separate files per recipient).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Guide (1-20) -->
+    <section id="videos" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Study Strategy</span>
+          <h2>Video Playlist Guide (Videos 1–20)</h2>
+          <p>Know exactly which videos to study for CIA &amp; ESE and which off-syllabus videos you can safely skip.</p>
+        </div>
+      </div>
+
+      <div class="video-grid" id="video-guide-grid">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Checklists & Quick Revision Sheet -->
+    <section id="revision" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Exam Readiness</span>
+          <h2>Checklists &amp; Quick Revision Sheet</h2>
+          <p>Check off topics as you master them and review every Tab → Group → Feature path &amp; shortcut.</p>
+        </div>
+      </div>
+
+      <div class="revision-layout">
+        <div class="card checklist-card">
+          <h3>CIA &amp; ESE Mastery Checklist</h3>
+          <div class="checklist-group">
+            <h4>CIA Checklist (Exercises 1–6)</h4>
+            <div id="cia-checklist" class="checklist-items"></div>
+          </div>
+          <div class="checklist-group">
+            <h4>ESE Checklist (Exercises 7–11)</h4>
+            <div id="ese-checklist" class="checklist-items"></div>
+          </div>
+        </div>
+
+        <div class="card revision-table-card">
+          <div class="rev-header">
+            <h3>Tab → Group → Feature &amp; Shortcuts</h3>
+            <input type="search" id="revision-search" class="search-input small" placeholder="Filter paths or shortcuts..." />
+          </div>
+          <div class="table-scroll">
+            <table class="rev-table">
+              <thead>
+                <tr>
+                  <th>Feature / Topic</th>
+                  <th>Exact Path (Tab → Group → Tool)</th>
+                  <th>Shortcut / Key Fact</th>
+                </tr>
+              </thead>
+              <tbody id="revision-tbody">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quiz & Exam Simulator -->
+    <section id="quiz" class="section">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Test Yourself</span>
+          <h2>Interactive Exam Simulator</h2>
+          <p>Test your knowledge with MCQs, Fill-in-the-Blanks, and True/False questions from CIA &amp; ESE.</p>
+        </div>
+      </div>
+
+      <div class="card quiz-container">
+        <!-- Quiz Setup Screen -->
+        <div id="quiz-setup" class="quiz-setup">
+          <h3>Choose Your Test Mode</h3>
+          <p>Questions are drawn directly from the BCA FY Office Administration syllabus (Exercises 1–11).</p>
+          <div class="quiz-mode-grid">
+            <button class="mode-card" data-quiz-mode="CIA">
+              <span class="mode-badge badge-cia">CIA Internal</span>
+              <strong>Exercises 1–6 Quiz</strong>
+              <span>Ribbon, Font, Paragraph, Watermark, Equations, Tables</span>
+            </button>
+            <button class="mode-card" data-quiz-mode="ESE">
+              <span class="mode-badge badge-ese">ESE External</span>
+              <strong>Exercises 7–11 Quiz</strong>
+              <span>Table Styles, Bullets, SmartArt/Chart, Visiting Card, Mail Merge</span>
+            </button>
+            <button class="mode-card" data-quiz-mode="ALL">
+              <span class="mode-badge badge-all">Complete Syllabus</span>
+              <strong>Full Mock Exam (20 Qs)</strong>
+              <span>Mixed MCQs, True/False &amp; Fill-in-the-Blanks</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quiz Active Screen -->
+        <div id="quiz-active" class="quiz-active hidden">
+          <div class="quiz-topbar">
+            <span id="quiz-progress-label">Question 1 of 10</span>
+            <span id="quiz-score-label">Score: 0</span>
+            <button id="quiz-quit-btn" class="btn btn-ghost btn-sm">Quit</button>
+          </div>
+          <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill" style="width: 0%"></div>
+          </div>
+
+          <div class="quiz-question-box">
+            <div class="q-meta">
+              <span id="q-type-badge" class="badge">MCQ</span>
+              <span id="q-topic-badge" class="badge badge-neutral">Exercise 1</span>
+            </div>
+            <h3 id="q-text">Question text goes here</h3>
+
+            <div id="q-options" class="q-options">
+              <!-- Populated by JS -->
+            </div>
+
+            <div id="q-fill-wrap" class="q-fill-wrap hidden">
+              <input type="text" id="q-fill-input" class="search-input" placeholder="Type your answer (e.g., Ctrl+D)..." autocomplete="off" />
+              <button id="q-fill-submit" class="btn btn-primary">Submit Answer</button>
+            </div>
+
+            <div id="q-feedback" class="q-feedback hidden"></div>
+          </div>
+
+          <div class="quiz-footer">
+            <button id="q-next-btn" class="btn btn-primary hidden">Next Question →</button>
+          </div>
+        </div>
+
+        <!-- Quiz Results Screen -->
+        <div id="quiz-results" class="quiz-results hidden">
+          <div class="results-hero">
+            <div class="score-circle" id="results-score-circle">85%</div>
+            <h3 id="results-title">Great Job!</h3>
+            <p id="results-subtitle">You answered X out of Y correctly.</p>
+            <div class="hero-actions" style="justify-content: center;">
+              <button id="quiz-retry-btn" class="btn btn-primary">Try Another Test</button>
+            </div>
+          </div>
+          <div id="results-review" class="results-review">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>BCA FY Office Administration — Complete Interactive Syllabus Guide (Exercises 1–11 | CIA &amp; ESE)</p>
+      <p class="footer-sub">Progress is saved automatically in your browser.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,43 +1,38 @@
 # BCA FY Office Administration — Interactive Syllabus & Exam Prep
 
-A single-page interactive web application covering the complete **BCA First Year Office Administration (Microsoft Word)** syllabus for both **CIA (Internal)** and **ESE (External)** exams.
+An interactive, single-page study guide for the BCA First Year Office Administration (Microsoft Word) syllabus. It covers practical exercises and revision material for CIA (internal) and ESE (external) exam preparation.
 
-## Syllabus Coverage
+## Syllabus coverage
 
-- **CIA Internal (Exercises 1–6, Videos 1–10)**
-  - Ex 1: Word Menus & Submenus (Ribbon Interface, Backstage)
-  - Ex 2: Font Formatting (`Home → Font`, `Ctrl+D`, Calibri 11 pt, max 1638 pt)
-  - Ex 3: Paragraph Formatting (Alignment, Indentation, Line Spacing)
-  - Ex 4: Page Border, Watermark (`Design`) & Header/Footer (`Insert`)
-  - Ex 5: Equations (`Alt+=`) & Symbols (Greek letters)
-  - Ex 6: Tables — Inserting a Mark Sheet (`Insert → Table`, `Tab` for new row)
-- **ESE External (Exercises 7–11, Videos 11–20)**
-  - Ex 7: Table Formatting & Table Styles (`Table Tools → Design`, Banded Rows)
-  - Ex 8: Bullets & Numbering (`Home → Paragraph`, `Ctrl+Shift+L`)
-  - Ex 9: Illustrations (`Insert → Pictures / SmartArt / Chart`)
-  - Ex 10: Visiting Card Design (Layout + Shapes & Text Boxes)
-  - Ex 11: Mail Merge (`Mailings` tab, Main Document, Data Source, Merge Fields)
+- **CIA internal (Exercises 1–6, Videos 1–10):** Word menus, font and paragraph formatting, page borders, watermarks, headers and footers, equations, symbols, and tables.
+- **ESE external (Exercises 7–11, Videos 11–20):** table formatting, bullets and numbering, illustrations, visiting card design, and mail merge.
 
 ## Features
 
-- **Interactive MS Word Ribbon Explorer**: Inspect every tab, group, and tool with exact `Tab → Group → Feature` paths and exam tips.
-- **4 Hands-On Interactive Labs**: Live Font/Paragraph/List sandbox, Watermark & Page Border previewer, Table Styles & Banded Rows tester, and a Mail Merge simulator.
-- **Video Playlist Guide (Videos 1–20)**: Clearly flags must-watch videos vs. off-syllabus videos to skip (References, Review, View).
-- **Checklists & Searchable Revision Sheet**: Track mastery in `localStorage` and search shortcuts/paths.
-- **Interactive Exam Simulator**: CIA, ESE, and Full Mock Exam modes with MCQs, True/False, and Fill-in-the-Blank questions.
+- Interactive MS Word Ribbon explorer with tab, group, and feature paths.
+- Four practice labs for formatting, borders and watermarks, table styles, and mail merge.
+- Video playlist guide identifying relevant and out-of-syllabus topics.
+- Searchable revision sheet and progress checklists saved in your browser.
+- CIA, ESE, and full mock exam modes with multiple question types.
 
-## Run Locally
+## Run locally
 
-Open `index.html` directly in your browser, or serve it with any static server:
+This is a static website. Open `index.html` in a browser, or start a local server from the repository root:
 
 ```bash
 python -m http.server 8085
 ```
 
-Then visit `http://localhost:8085`.
+Then open [http://localhost:8085](http://localhost:8085).
 
-## Deploy to GitHub Pages
+## Deploy with GitHub Pages
 
-1. Push this repository to GitHub.
-2. Go to **Settings → Pages** and select the `main` branch (`/` root).
-3. `.nojekyll` is already included for instant static hosting.
+The repository is already on GitHub, so you do not need to push it again to follow these steps.
+
+1. Open the repository’s **Settings** tab.
+2. In the sidebar, select **Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Set the branch to **main** and the folder to **/(root)**, then click **Save**.
+5. Wait for the Pages deployment to finish. GitHub will show the published URL in **Settings → Pages**. For this repository, it is expected to be [https://shubhamsanap7.github.io/FY-BCA-Office-Administration/](https://shubhamsanap7.github.io/FY-BCA-Office-Administration/).
+
+The `.nojekyll` file is included to prevent GitHub Pages from running Jekyll over the static files. It does not enable or publish Pages by itself; the Pages source must still be configured in repository settings.
